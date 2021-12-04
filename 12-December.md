@@ -23,3 +23,13 @@
 * red cabbage [Rotkohl] (stored)
 * white cabbage [Weißkohl] (stored)
 * onion [Zwiebel] (stored)
+
+
+## Salad
+
+
+* chicory [Chicorée]
+* endive salad [Endiviensalat] 
+* lamb‘s lettuce [Feldsalat]
+* purslane [Portulak]
+* radicchio [Radicchio] (stored)
