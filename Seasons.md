@@ -1,4 +1,4 @@
-# [Home][home]
+# *[home]: https://github.com/myproject/wiki/Home
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
