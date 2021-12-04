@@ -1,10 +1,11 @@
-List of seasonal foods by month:
 # My menu
-* [January][January]
-* [December][December]
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
 
-[January]:(https://github.com/iamverg/saisonkalender/wiki/01-January)
-[December]:(https://github.com/iamverg/saisonkalender/wiki/12-december)
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
 
 # [January](https://github.com/iamverg/saisonkalender/wiki/01-January)
 
