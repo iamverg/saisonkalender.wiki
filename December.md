@@ -1,7 +1,7 @@
 # Fruits
 
-Apple (stored)
-Pear (stored)
+* Apple (stored)
+* Pear (stored)
 
 
 # Vegetables
