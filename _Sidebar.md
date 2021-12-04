@@ -3,4 +3,4 @@
 ***
 
 [Seasons](https://github.com/iamverg/saisonkalender/wiki/seasons)
-+ [January](https://github.com/iamverg/saisonkalender/wiki/january)
+> [January](https://github.com/iamverg/saisonkalender/wiki/january)
