@@ -1,8 +1,9 @@
 [Home](https://github.com/iamverg/saisonkalender/wiki)
 
- <summary> [Seasons](https://github.com/iamverg/saisonkalender/wiki/seasons) </summary>
+[Seasons](https://github.com/iamverg/saisonkalender/wiki/seasons)
 
- <details>  [January](https://github.com/iamverg/saisonkalender/wiki/january) </details>
+[January](https://github.com/iamverg/saisonkalender/wiki/january) 
+
 
 
 
