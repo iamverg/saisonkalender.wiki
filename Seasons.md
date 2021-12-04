@@ -1,1 +1,1 @@
-[January](https://github.com/iamverg/saisonkalender/wiki/January)
+[January](https://github.com/iamverg/saisonkalender/wiki/01January)
