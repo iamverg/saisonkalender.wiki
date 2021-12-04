@@ -2,3 +2,22 @@
 
 
 # Vegetables
+
+
+* butter beet [Butterrübe]
+* mushrooms [Champignon]
+* kale [Grünkohl]
+* leek [Lauch]
+* parsnip [Pastinaken]
+* Brussels sprout [Rosenkohl]
+* black salsify [Schwarzwurzel]
+* turnips [Steckrüben]
+* Jerusalem artichoke [Topinambur]
+* savoy [Wirsing]
+* potatoe [Kartoffel] (stored)
+* pumpkin [Kürbis] (stored)
+* carrot [Karotte] (stored)
+* beetroot [Rote Beete] (stored)
+* red cabbage [Rotkohl] (stored)
+* white cabbage [Weißkohl] (stored)
+* onion [Zwiebel] (stored)
