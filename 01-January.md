@@ -1,5 +1,7 @@
 # Fruits
 
+* apple [Apfel] (stored)
+
 
 # Vegetables
 
@@ -11,7 +13,6 @@
 * black salsify [Schwarzwurzel]
 * Jerusalem artichoke [Topinambur]
 * savoy [Wirsing]
-
 * butter beet [Butterrübe] (stored)
 * potatoe [Kartoffel] (stored)
 * pumpkin [Kürbis] (stored)
